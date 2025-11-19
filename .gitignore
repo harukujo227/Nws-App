@@ -1,0 +1,13 @@
+*.apk
+*.iml
+*.log
+*.hprof
+.gradle
+.DS_Store
+app/src/main/res/values/keys.xml
+app/fabric.properties
+/local.properties
+/.idea
+/build
+/captures
+/projectFilesBackup
